@@ -26,7 +26,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "catalog:",
 		"@org/dx": "workspace:*",
-		"@types/node": "^24.0.0",
+		"@types/node": "^26.6.11",
 		"rimraf": "catalog:",
 		"tsup": "catalog:",
 		"typescript": "catalog:",
