@@ -1,0 +1,47 @@
+{
+  "name": "demo-core",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && tsup",
+    "clean": "rimraf ./dist",
+    "lint": "biome check ./src",
+    "lint:fix": "biome check --write ./src",
+    "format": "biome format --write ./src",
+    "boundaries": "eslint ./src",
+    "test": "vitest --run --passWithNoTests",
+    "test:watch": "vitest"
+  },
+  "nx": {
+    "tags": [
+      "domain-demo",
+      "layer-core"
+    ]
+  },
+  "engines": {
+    "node": ">=24.22.3"
+  },
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "@org/dx": "workspace:*",
+    "@biomejs/biome": "catalog:",
+    "rimraf": "catalog:",
+    "tsup": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

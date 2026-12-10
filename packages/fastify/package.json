@@ -1,0 +1,43 @@
+{
+	"name": "@org/fastify",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"files": ["dist"],
+	"exports": {
+		".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+		"./orpc": { "types": "./dist/orpc.d.ts", "import": "./dist/orpc.js" }
+	},
+	"scripts": {
+		"build": "tsc -p tsconfig.json && tsup",
+		"clean": "rimraf dist",
+		"lint": "biome check ./src",
+		"lint:fix": "biome check --write ./src",
+		"format": "biome format --write ./src",
+		"boundaries": "eslint ./src",
+		"test": "vitest --run --passWithNoTests"
+	},
+	"nx": { "tags": ["shared"] },
+	"engines": { "node": ">=24.22.3" },
+	"dependencies": {
+		"@orpc/openapi": "^1.17.3",
+		"@orpc/server": "^1.17.3",
+		"@orpc/zod": "^1.17.3",
+		"@org/dal": "workspace:*",
+		"@scalar/fastify-api-reference": "^1.62.5",
+		"fastify": "^5.12.8",
+		"fastify-plugin": "^6.0.0",
+		"kysely": "^0.28.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "catalog:",
+		"@org/dx": "workspace:*",
+		"@types/node": "^24.0.0",
+		"rimraf": "catalog:",
+		"tsup": "catalog:",
+		"typescript": "catalog:",
+		"vitest": "catalog:"
+	}
+}

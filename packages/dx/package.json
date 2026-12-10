@@ -1,0 +1,29 @@
+{
+	"name": "@org/dx",
+	"version": "0.0.0",
+	"private": true,
+	"exports": {
+		"./tsconfig": "./tsconfig.base.json",
+		"./tsconfig/lib": "./tsconfig.lib.json",
+		"./tsconfig/deployable": "./tsconfig.deployable.json",
+		"./biome": "./biome.json",
+		"./tsup": "./tsup.base.mjs",
+		"./vitest": "./vitest.base.mjs"
+	},
+	"scripts": {
+		"lint": "biome check .",
+		"lint:fix": "biome check --write .",
+		"format": "biome format --write ."
+	},
+	"dependencies": {
+		"vite-tsconfig-paths": "^6.1.1"
+	},
+	"devDependencies": {
+		"typescript": "catalog:"
+	},
+	"nx": {
+		"tags": [
+			"shared"
+		]
+	}
+}

@@ -1,0 +1,26 @@
+tag_prefix = "v"
+from_latest_tag = true
+ignore_merge_commits = true
+
+generate_mono_repository_global_tag = false
+generate_mono_repository_package_tags = true
+
+branch_whitelist = ["main", "release/**"]
+
+[changelog]
+authors = []
+
+# Register one entry per releasable project / package after scaffolding:
+#
+# [packages]
+# demo-dal = { path = "services/demo/dal", bump_profiles = "node-release" }
+# demo-api = { path = "services/demo/api", bump_profiles = "node-release" }
+
+[bump_profiles.node-release]
+pre_bump_hooks = [
+  "pnpm version --no-git-tag-version --allow-same-version {{version}}",
+  "pnpm run build",
+]
+post_bump_hooks = [
+  "pnpm publish --access public",
+]

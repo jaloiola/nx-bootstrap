@@ -1,0 +1,18 @@
+{
+	"root": false,
+	"$schema": "https://biomejs.dev/schemas/2.5.5/schema.json",
+	"linter": {
+		"enabled": true,
+		"rules": {
+			"correctness": {
+				"noUnusedFunctionParameters": "off",
+				"noUnusedVariables": "warn"
+			},
+			"style": {
+				"useBlockStatements": "error"
+			}
+		}
+	},
+	"formatter": { "enabled": true, "indentStyle": "tab" },
+	"files": { "includes": ["**", "!node_modules", "!dist"] }
+}

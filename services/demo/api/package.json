@@ -1,0 +1,63 @@
+{
+	"name": "demo-api",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "tsc -p tsconfig.json && tsup",
+		"clean": "rimraf ./dist",
+		"dev": "tsup --watch --onSuccess \"node ./dist/app/server.js\"",
+		"start": "node ./dist/app/server.js",
+		"lint": "biome check ./src ./tests",
+		"lint:fix": "biome check --write ./src ./tests",
+		"format": "biome format --write ./src ./tests",
+		"boundaries": "eslint ./src",
+		"test": "vitest --run --passWithNoTests",
+		"typecheck": "tsc --ignoreConfig --noEmit --strict --module nodenext --moduleResolution nodenext --skipLibCheck --target es2022 tests/typecheck.ts"
+	},
+	"nx": {
+		"tags": [
+			"domain-demo",
+			"layer-service"
+		]
+	},
+	"engines": {
+		"node": ">=24.22.3"
+	},
+	"license": "ISC",
+	"dependencies": {
+		"@fastify/cors": "^11.3.0",
+		"@orpc/client": "^1.17.3",
+		"@orpc/contract": "^1.17.3",
+		"@orpc/openapi": "^1.17.3",
+		"@orpc/openapi-client": "^1.17.3",
+		"@orpc/server": "^1.17.3",
+		"@orpc/zod": "^1.17.3",
+		"@org/fastify": "workspace:*",
+		"@org/observability": "workspace:*",
+		"@org/settings": "workspace:*",
+		"demo-contract": "workspace:*",
+		"demo-dal": "workspace:*",
+		"fastify": "^5.12.8",
+		"kysely": "^0.28.0",
+		"zod": "catalog:",
+		"zod-config": "^1.4.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "catalog:",
+		"@electric-sql/pglite": "^0.3.0",
+		"@org/dal": "workspace:*",
+		"@org/dx": "workspace:*",
+		"@orpc/client": "^1.17.3",
+		"@orpc/contract": "^1.17.3",
+		"@types/node": "^24.0.0",
+		"kysely-pglite-dialect": "^1.2.0",
+		"rimraf": "catalog:",
+		"tsup": "catalog:",
+		"typescript": "catalog:",
+		"vitest": "catalog:"
+	},
+	"imports": {
+		"#*": "./dist/app/*"
+	}
+}

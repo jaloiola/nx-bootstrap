@@ -1,0 +1,12 @@
+{
+	"extends": "@org/dx/tsconfig/deployable",
+	"compilerOptions": {
+		"noImplicitAny": false,
+		"outDir": "dist",
+		"rootDir": "src",
+		"tsBuildInfoFile": "dist/.tsbuildinfo",
+		"paths": { "#*": ["./src/*"] }
+	},
+	"include": ["src/**/*"],
+	"exclude": ["dist", "node_modules"]
+}

@@ -1,0 +1,47 @@
+{
+	"name": "@org/dal",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"files": [
+		"dist"
+	],
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		}
+	},
+	"scripts": {
+		"build": "tsc -p tsconfig.json && tsup",
+		"clean": "rimraf dist",
+		"lint": "biome check ./src",
+		"lint:fix": "biome check --write ./src",
+		"format": "biome format --write ./src",
+		"test": "vitest --run --passWithNoTests"
+	},
+	"engines": {
+		"node": ">=24.22.3"
+	},
+	"dependencies": {
+		"kysely": "^0.28.0",
+		"pg": "^8.19.0"
+	},
+	"devDependencies": {
+		"@org/dx": "workspace:*",
+		"@biomejs/biome": "catalog:",
+		"@types/node": "^24.0.0",
+		"@types/pg": "^8.18.0",
+		"rimraf": "catalog:",
+		"tsup": "catalog:",
+		"typescript": "catalog:",
+		"vitest": "catalog:"
+	},
+	"nx": {
+		"tags": [
+			"shared"
+		]
+	}
+}

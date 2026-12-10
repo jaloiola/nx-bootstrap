@@ -1,0 +1,64 @@
+{
+	"name": "demo-contract",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"files": [
+		"dist"
+	],
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		},
+		"./contract": {
+			"types": "./dist/contract.d.ts",
+			"import": "./dist/contract.js"
+		},
+		"./api": {
+			"types": "./dist/api.d.ts",
+			"import": "./dist/api.js"
+		},
+		"./rpc": {
+			"types": "./dist/rpc.d.ts",
+			"import": "./dist/rpc.js"
+		},
+		"./package.json": "./package.json"
+	},
+	"scripts": {
+		"build": "tsc -p tsconfig.json && tsup",
+		"clean": "rimraf ./dist",
+		"lint": "biome check ./src",
+		"lint:fix": "biome check --write ./src",
+		"format": "biome format --write ./src",
+		"boundaries": "eslint ./src",
+		"test": "vitest --run --passWithNoTests"
+	},
+	"nx": {
+		"tags": [
+			"domain-demo",
+			"layer-contract"
+		]
+	},
+	"engines": {
+		"node": ">=24.22.3"
+	},
+	"license": "ISC",
+	"dependencies": {
+		"@orpc/client": "^1.17.3",
+		"@orpc/contract": "^1.17.3",
+		"@orpc/openapi-client": "^1.17.3",
+		"@orpc/server": "^1.17.3",
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "catalog:",
+		"@org/dx": "workspace:*",
+		"rimraf": "catalog:",
+		"tsup": "catalog:",
+		"typescript": "catalog:",
+		"vitest": "catalog:"
+	}
+}

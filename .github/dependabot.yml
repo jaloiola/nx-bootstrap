@@ -1,0 +1,21 @@
+version: 2
+
+updates:
+  # One PR per group keeps the noise down; security updates still come through
+  # on their own as soon as an advisory lands.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 10
+    groups:
+      dev-dependencies:
+        dependency-type: development
+      production-dependencies:
+        dependency-type: production
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+
