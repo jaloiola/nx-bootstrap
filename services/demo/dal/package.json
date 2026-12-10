@@ -44,9 +44,9 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "catalog:",
-		"@electric-sql/pglite": "^0.3.0",
+		"@electric-sql/pglite": "^0.6.2",
 		"@org/dx": "workspace:*",
-		"@types/node": "^24.0.0",
+		"@types/node": "^26.6.11",
 		"kysely-pglite-dialect": "^1.2.0",
 		"rimraf": "catalog:",
 		"tsup": "catalog:",
