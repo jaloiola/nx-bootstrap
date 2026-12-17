@@ -44,13 +44,13 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "catalog:",
-		"@electric-sql/pglite": "^0.3.0",
+		"@electric-sql/pglite": "^0.6.3",
 		"@org/dx": "workspace:*",
-		"@types/node": "^24.0.0",
+		"@types/node": "^26.6.12",
 		"kysely-pglite-dialect": "^1.2.0",
 		"rimraf": "catalog:",
 		"tsup": "catalog:",
-		"tsx": "^4.20.0",
+		"tsx": "^4.23.16",
 		"typescript": "catalog:",
 		"vitest": "catalog:"
 	}
