@@ -38,8 +38,8 @@
 		"@org/settings": "workspace:*",
 		"demo-contract": "workspace:*",
 		"demo-dal": "workspace:*",
-		"fastify": "^5.12.8",
-		"kysely": "^0.28.0",
+		"fastify": "^5.12.9",
+		"kysely": "^0.29.9",
 		"zod": "catalog:",
 		"zod-config": "^1.4.0"
 	},

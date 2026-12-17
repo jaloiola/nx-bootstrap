@@ -26,10 +26,10 @@
 		"@orpc/server": "^1.17.3",
 		"@orpc/zod": "^1.17.3",
 		"@org/dal": "workspace:*",
-		"@scalar/fastify-api-reference": "^1.62.5",
-		"fastify": "^5.12.8",
+		"@scalar/fastify-api-reference": "^1.88.0",
+		"fastify": "^5.12.9",
 		"fastify-plugin": "^6.0.0",
-		"kysely": "^0.28.0"
+		"kysely": "^0.29.9"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "catalog:",
