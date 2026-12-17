@@ -20,7 +20,7 @@
 	},
 	"nx": { "tags": ["shared"] },
 	"engines": { "node": ">=24.22.3" },
-	"dependencies": { "fastify": "^5.12.8" },
+	"dependencies": { "fastify": "^5.12.9" },
 	"devDependencies": {
 		"@biomejs/biome": "catalog:",
 		"@org/dx": "workspace:*",
