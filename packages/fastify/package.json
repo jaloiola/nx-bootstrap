@@ -22,14 +22,14 @@
 	"nx": { "tags": ["shared"] },
 	"engines": { "node": ">=24.22.3" },
 	"dependencies": {
-		"@orpc/openapi": "^1.17.3",
-		"@orpc/server": "^1.17.3",
-		"@orpc/zod": "^1.17.3",
+		"@orpc/openapi": "^1.17.4",
+		"@orpc/server": "^1.17.4",
+		"@orpc/zod": "^1.17.4",
 		"@org/dal": "workspace:*",
-		"@scalar/fastify-api-reference": "^1.62.5",
-		"fastify": "^5.12.8",
+		"@scalar/fastify-api-reference": "^1.89.0",
+		"fastify": "^5.12.10",
 		"fastify-plugin": "^6.0.0",
-		"kysely": "^0.28.0"
+		"kysely": "^0.29.10"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "catalog:",
